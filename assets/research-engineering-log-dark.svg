@@ -1,13 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="214" viewBox="0 0 860 214" role="img" aria-labelledby="title description">
-  <title id="title">Research &amp; Engineering Log</title>
-  <desc id="description">This card will populate after its first scheduled workflow run.</desc>
-  <rect x="1" y="1" width="858" height="212" rx="14" fill="#0d1117" stroke="#30363d"/>
-  <text x="28" y="38" fill="#e6edf3" font-size="18" font-weight="700">Research &amp; Engineering Log</text>
-  <text x="832" y="37" text-anchor="end" fill="#8b949e" font-size="10" font-weight="600" letter-spacing="1">GITHUB GRAPHQL</text>
-  <text x="28" y="78" fill="#58a6ff" font-size="11" font-weight="700" letter-spacing="1">LATEST PUSH</text>
-  <text x="190" y="78" fill="#e6edf3" font-size="14">Waiting for the first workflow refresh</text>
-  <text x="28" y="126" fill="#58a6ff" font-size="11" font-weight="700" letter-spacing="1">RECENT MERGED PR</text>
-  <text x="190" y="126" fill="#e6edf3" font-size="14">Waiting for the first workflow refresh</text>
-  <text x="28" y="174" fill="#58a6ff" font-size="11" font-weight="700" letter-spacing="1">STACK SHIFT</text>
-  <text x="190" y="174" fill="#e6edf3" font-size="14">Web/Java/OSS -&gt; Python, NumPy &amp; Civil/Geotech</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="214" viewBox="0 0 860 214" role="img" aria-labelledby="title description"><title id="title">Research &amp; Engineering Log</title><desc id="description">Recent repository and merged pull request activity.</desc><rect x="1" y="1" width="858" height="212" rx="14" fill="#0d1117" stroke="#30363d"/><text x="28" y="38" fill="#e6edf3" font-size="18" font-weight="700">Research &amp; Engineering Log</text><text x="832" y="37" text-anchor="end" fill="#8b949e" font-size="10" font-weight="600" letter-spacing="1">GITHUB GRAPHQL</text><text x="28" y="78" fill="#58a6ff" font-size="11" font-weight="700" letter-spacing="1">LATEST PUSH</text><text x="190" y="78" fill="#e6edf3" font-size="14">Darshwan/Hydropulse — fix: load environment variables from .env file in main entry po...</text><text x="28" y="126" fill="#58a6ff" font-size="11" font-weight="700" letter-spacing="1">RECENT MERGED PR</text><text x="190" y="126" fill="#e6edf3" font-size="14">Doenet/DoenetML#796 merged (11mo ago)</text><text x="28" y="174" fill="#58a6ff" font-size="11" font-weight="700" letter-spacing="1">STACK SHIFT</text><text x="190" y="174" fill="#e6edf3" font-size="14">Web/Java/OSS -&gt; Python, NumPy &amp; Civil/Geotech</text></svg>

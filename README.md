@@ -12,9 +12,9 @@ Civil Engineering undergrad (IOE–TU) with a background in full-stack web, Java
 ![Research & Engineering Log](assets/research-engineering-log-light.svg#gh-light-mode-only)
 ![Research & Engineering Log](assets/research-engineering-log-dark.svg#gh-dark-mode-only)
 
-- **Latest push:** This card will populate after the first workflow run.
-- **Recent PR:** This card will populate after the first workflow run.
-- **Stack shift:** Web/Java/OSS → Python, NumPy & Civil/Geotech
+- **Latest push:** [Darshwan/Hydropulse](https://github.com/Darshwan/Hydropulse) — [fix: load environment variables from .env file in main entry point](https://github.com/Darshwan/Hydropulse/commit/0c9974ca77e3e267c1e06d0bebf4eb8d91376d11) (7mo ago)
+- **Recent PR:** [Doenet/DoenetML#796](https://github.com/Doenet/DoenetML/pull/796) merged (11mo ago)
+- **Stack shift:** Web/Java/OSS -> Python, NumPy & Civil/Geotech
 <!-- RESEARCH-ENGINEERING-LOG:END -->
 
 **A few repos to check out**
