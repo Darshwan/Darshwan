@@ -1,0 +1,7 @@
+{
+  "repositories": [
+    "Darshwan/Hydropulse",
+    "Darshwan/Intelligent-Data-Pipeline"
+  ],
+  "stack_shift": "Web/Java/OSS -> Python, NumPy & Civil/Geotech"
+}
