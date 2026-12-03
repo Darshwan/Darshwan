@@ -1,4 +1,4 @@
-### Hi, I'm Darshwan
+### Hi, I'm Darshan
 
 Civil Engineering undergrad (IOE–TU) with a background in full-stack web, Java, and open-source work. I'm moving my focus toward numerical methods, structural and geotechnical modeling, and geospatial data in Python.
 
