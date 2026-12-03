@@ -17,9 +17,12 @@ Civil Engineering undergrad (IOE–TU) with a background in full-stack web, Java
 - **Stack shift:** Web/Java/OSS -> Python, NumPy & Civil/Geotech
 <!-- RESEARCH-ENGINEERING-LOG:END -->
 
-**A few repos to check out**
+**Selected projects & tools**
+- [LogVision](https://github.com/Darshwan/LogVision) — A Node.js and TypeScript logging library and CLI for readable, structured logs and log-file analysis.
 - [HydroPulse](https://github.com/Darshwan/Hydropulse) — Prototype exploring hydropower project evaluation and geological risk factors.
 - [Intelligent Data Pipeline](https://github.com/Darshwan/Intelligent-Data-Pipeline) — Data pipeline for Nepal earthquake, weather, and flood records with spatial queries.
+
+I’m building practical tools today and hope to grow this into Python libraries for numerical methods and civil engineering as I develop those projects.
 
 **Open-source PRs**
 - [Doenet/DoenetML #796](https://github.com/Doenet/DoenetML/pull/796) — Fixed nested `<p>` tag rendering warnings.
